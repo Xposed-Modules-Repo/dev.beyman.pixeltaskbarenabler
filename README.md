@@ -95,7 +95,8 @@ Dado que esta aplicación solicita permisos especiales para modificar funciones 
 3. Abre tu **Xposed Manager**.
 4. Ve a la pestaña de "Módulos" y activa **Pixel Taskbar Enabler**.
 5. Asegúrate de que **Pixel Launcher** esté marcado en la lista de aplicaciones objetivo.
-6. Abre la aplicación de Pixel Taskbar Enabler, ajusta las opciones a tu gusto y presiona **Aplicar Cambios** (esto reiniciará tu launcher automáticamente).
+6. Ve a tu gestor de root (como **KernelSU**, **Magisk** o **APatch**) y concédele permisos de superusuario a **Pixel Taskbar Enabler**. Esto permite que la app reinicie el Pixel Launcher automáticamente cada vez que apliques cambios *(de lo contrario, tendrás que forzar la detención de la aplicación Pixel Launcher manualmente desde los Ajustes del sistema)*.
+7. Abre Pixel Taskbar Enabler, ajusta las opciones a tu gusto y presiona **Aplicar Cambios**.
 
 ---
 
@@ -193,7 +194,8 @@ Since this application requests special permissions to modify internal system fu
 3. Open your **Xposed Manager**.
 4. Go to the "Modules" tab and enable **Pixel Taskbar Enabler**.
 5. Ensure that **Pixel Launcher** is checked in the target applications list.
-6. Open the Pixel Taskbar Enabler app, adjust the options to your liking, and press **Apply Changes** (this will restart your launcher automatically).
+6. Open your root manager (such as **KernelSU**, **Magisk**, or **APatch**) and grant superuser permissions to **Pixel Taskbar Enabler**. This allows the app to restart the Pixel Launcher automatically whenever you apply changes *(otherwise, you will have to manually force stop the Pixel Launcher app via System Settings)*.
+7. Open Pixel Taskbar Enabler, adjust the options to your liking, and tap **Apply Changes**.
 
 ---
 
@@ -230,7 +232,6 @@ This project is possible thanks to the following open-source contributions and t
 ### License
 
 Pixel Taskbar Enabler is licensed under the [GNU General Public License v3](http://www.gnu.org/copyleft/gpl.html).
-
 
 <br>
 
