@@ -1,16 +1,3 @@
-<details>
-<summary>🇨🇴 🙏 <b>Colombia needs us / Colombia nos necesita</b> ❤️</summary>
-
-<br>
-
-> **[EN]** Pixel Taskbar Enabler is free. However, Colombia, my country, recently suffered a devastating earthquake. The most vulnerable communities in the **Pacific** (including **Chocó**, **Buenaventura**, and others) and parts of the **Andean region** **need us**. If you value this module, please consider supporting through **any official organization or verified donation site**. *Feel free to research this crisis independently. Thank you for your attention.*
->
-> **[ES]** Pixel Taskbar Enabler es gratuito. Sin embargo, Colombia, mi país, acaba de sufrir un devastador terremoto. Las comunidades más vulnerables del **Pacífico** (incluyendo **Chocó**, **Buenaventura** y otras) y parte de la **región Andina** **nos necesitan**. Si valoras este módulo, considera apoyar a través de **cualquier entidad oficial o sitio de donación verificado**. *Te invito a investigar sobre esta emergencia por tu cuenta. Gracias por tu atención.*
-
-</details>
-
----
-
 <div align="center">
 
 [![Latest Release](https://img.shields.io/github/v/release/beymans-code/pixel-taskbar-enabler?style=for-the-badge&color=blue)](https://github.com/beymans-code/pixel-taskbar-enabler/releases/latest)
@@ -25,7 +12,7 @@
 </p>
 
 
-| [![Download](https://img.shields.io/github/v/release/beymans-code/pixel-taskbar-enabler?style=for-the-badge&color=orange&logoColor=orange&label=Download&logo=DocuSign)](https://github.com/beymans-code/pixel-taskbar-enabler/releases/latest) | [![VirusTotal](https://img.shields.io/badge/VirusTotal-0/67_Clean-brightgreen?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/16e29ec671490824612686adcc6aad08b94db30f8dad8bb6c67f261c3d1cf03c?nocache=1) |
+| [![Download](https://img.shields.io/github/v/release/beymans-code/pixel-taskbar-enabler?style=for-the-badge&color=orange&logoColor=orange&label=Download&logo=DocuSign)](https://github.com/beymans-code/pixel-taskbar-enabler/releases/latest) | [![VirusTotal](https://img.shields.io/badge/VirusTotal-0/67_Clean-brightgreen?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/02358430ea675db80ab95b9555bc8308100e103026e2678706b927c4121cdc2f?nocache=1) |
 |---|---|
 
 | [**GitHub Repo**](https://github.com/beymans-code/pixel-taskbar-enabler) | <a href="https://github.com/beymans-code/pixel-taskbar-enabler/releases"><img src="https://img.shields.io/github/downloads/beymans-code/pixel-taskbar-enabler/total?style=for-the-badge&logo=Bookmeter&label=Downloads&logoColor=yellow&color=yellow" width="100%"></a> | <a href="https://github.com/beymans-code/pixel-taskbar-enabler/stargazers"><img src="https://img.shields.io/github/stars/beymans-code/pixel-taskbar-enabler?style=for-the-badge&logo=github&label=Stars&color=yellow" width="100%"></a> |
@@ -55,10 +42,16 @@ Gracias a que utiliza Xposed, los cambios se aplican en la memoria, haciéndolos
 
 ### Características
 
-* **Activación de la Taskbar:** Fuerza la aparición de la barra de tareas del Pixel Launcher en tu dispositivo móvil.
-* **Escala de Iconos y Carpetas:** Ajusta el tamaño de los iconos en la barra de tareas y el grid de aplicaciones.
-* **Cantidad de Iconos:** Controla cuántas aplicaciones quieres que se muestren simultáneamente en el dock inferior.
-* **Recientes tipo Móvil:** Obliga al sistema a mostrar la vista de "Aplicaciones Recientes" con el estilo clásico de teléfono, incluso cuando la interfaz simula estar en una tablet.
+* **Interruptor Maestro (Activar Módulo):** Habilita o deshabilita globalmente todos los hooks del módulo en Pixel Launcher y System UI.
+* **Barra de Tareas (Taskbar):** Activa la barra de tareas en tu móvil sin alterar el DPI global, ajusta su escala general, define la cantidad de aplicaciones fijadas en el dock y elige si el botón de aplicaciones (junto con su separador) va a la izquierda o a la derecha.
+* **Recientes:** Alterna entre el estilo clásico móvil y la cuadrícula de tablet, con controles independientes de escala para los encabezados en ambas vistas.
+* **Burbujas:**
+  * **Diseño Inferior (Bubble Bottom Layout):** Coloca las burbujas flotantes en la parte inferior para un uso cómodo a una mano.
+  * **Posición de Cerrar (Dismiss Target):** Configura dónde aparece el área de cierre (arriba, abajo, izquierda, derecha o centro) con animaciones direccionales, sombras y padding en bordes, sin afectar ventanas PiP.
+  * **Fondo y Blur:** Controla la opacidad, activa el desenfoque (`SurfaceControl` blur) con intensidad ajustable y personaliza el color mediante un selector HSV/RGB/HEX con roles dinámicos de Material You y muestras guardadas.
+* **Bubble Launcher:** Reemplaza las burbujas recientes por un lanzador de aplicaciones con buscador, tipografía Google Sans, blur esmerilado, colores personalizados de fondo/texto y selector de posición (izquierda o derecha) en la fila de burbujas.
+* **Interfaz Material 3 por Categorías:** Pantalla principal limpia con 4 categorías base, subpáginas dedicadas con animación de gesto predictivo atrás (*Predictive Back*) estilo tarjeta de sistema, selectores `BottomSheet`, historial compartido de **Deshacer/Rehacer**, menú `⋮` superior para reiniciar servicios o restablecer configuraciones (con confirmación estilo BottomSheet), registros y cambio de idioma/icono.
+* **Actualizaciones y Novedades desde GitHub:** Verifica nuevas versiones, descarga e instala actualizaciones automáticamente y muestra la línea de tiempo de *commits* en vivo.
 
 ---
 
@@ -81,8 +74,12 @@ Compatible con **Android 17**.
 Dado que esta aplicación solicita permisos especiales para modificar funciones internas del sistema a través de Xposed, es muy común que **Google Play Protect** la marque como "App desconocida" o la bloquee al intentar instalarla. Esto es un falso positivo estándar para módulos root fuera de la Play Store.
 
 ✅ **Esta aplicación es 100% segura y de código abierto.**
-- No recopila datos, no se conecta a internet y todo el código está disponible públicamente aquí para su revisión.
-- Puedes verificar el análisis del APK en **[VirusTotal (0 Detecciones)](https://www.virustotal.com/gui/file/16e29ec671490824612686adcc6aad08b94db30f8dad8bb6c67f261c3d1cf03c?nocache=1)**.
+- No recopila datos ni telemetría; solo consulta la API pública de GitHub cuando comprueba actualizaciones o carga la sección «Novedades en GitHub», y todo el código está disponible públicamente aquí para su revisión.
+- Puedes verificar el análisis del APK en **[VirusTotal (0 Detecciones)](https://www.virustotal.com/gui/file/02358430ea675db80ab95b9555bc8308100e103026e2678706b927c4121cdc2f?nocache=1)** (o subir y analizar cualquier versión por tu cuenta en VirusTotal para mayor seguridad).
+- Si prefieres mayor seguridad, puedes analizar cualquier versión tú mismo:
+  1. Descarga el archivo `.apk` de la versión que quieras desde **[GitHub Releases](https://github.com/beymans-code/pixel-taskbar-enabler/releases)**.
+  2. Entra en **[virustotal.com](https://www.virustotal.com/)** y pulsa **Choose file**.
+  3. Selecciona el `.apk` descargado para ver el análisis completo de todos los motores antivirus.
 
 > Si Play Protect bloquea la instalación, pulsa en **"Más detalles" (Learn more)** y luego en **"Instalar de todas formas" (Install anyway)**.
 
@@ -92,11 +89,12 @@ Dado que esta aplicación solicita permisos especiales para modificar funciones 
 
 1. Descarga el último **APK** desde la página de Releases (Lanzamientos).
 2. Instala el módulo en tu dispositivo.
-3. Abre tu **Xposed Manager**.
+3. Abre tu **Xposed Manager** (LSPosed, Vector, etc.).
 4. Ve a la pestaña de "Módulos" y activa **Pixel Taskbar Enabler**.
-5. Asegúrate de que **Pixel Launcher** esté marcado en la lista de aplicaciones objetivo.
-6. Ve a tu gestor de root (como **KernelSU**, **Magisk** o **APatch**) y concédele permisos de superusuario a **Pixel Taskbar Enabler**. Esto permite que la app reinicie el Pixel Launcher automáticamente cada vez que apliques cambios *(de lo contrario, tendrás que forzar la detención de la aplicación Pixel Launcher manualmente desde los Ajustes del sistema)*.
-7. Abre Pixel Taskbar Enabler, ajusta las opciones a tu gusto y presiona **Aplicar Cambios**.
+5. Asegúrate de que **Pixel Launcher** y **System UI** estén marcados en la lista de aplicaciones objetivo (este último es necesario para las opciones de burbujas y Bubble Launcher).
+6. Ve a tu gestor de root (como **KernelSU**, **Magisk** o **APatch**) y concédele permisos de superusuario a **Pixel Taskbar Enabler**. Esto permite que la app reinicie Pixel Launcher y System UI automáticamente cada vez que apliques cambios *(de lo contrario, tendrás que forzar la detención manualmente desde los Ajustes del sistema)*.
+7. Abre Pixel Taskbar Enabler, activa **Activar módulo**, explora las 4 categorías (**Barra de tareas**, **Recientes**, **Burbujas** y **Bubble Launcher**) y pulsa el botón flotante **+** → **Guardar** para aplicar los cambios.
+8. Usa el menú **⋮** superior derecho cuando necesites reiniciar System UI y Pixel Launcher manualmente o restablecer todas las configuraciones a sus valores de fábrica.
 
 ---
 
@@ -154,10 +152,16 @@ Because it uses Xposed, changes are applied in memory, making them non-destructi
 
 ### Features
 
-* **Taskbar Activation:** Forces the appearance of the Pixel Launcher taskbar on your mobile device.
-* **Icon and Folder Scaling:** Adjust the size of the icons in the taskbar and the app grid.
-* **Icon Count:** Control how many apps you want to display simultaneously on the bottom dock.
-* **Mobile-style Recents:** Forces the system to show the "Recent Apps" view with the classic phone style, even when the interface is simulating a tablet.
+* **Master Switch (Enable Module):** Globally enables or disables all module hooks across Pixel Launcher and System UI.
+* **Taskbar:** Forces the Pixel Launcher taskbar on your phone without changing the global DPI, adjusts its overall scale, sets the number of pinned apps in the dock, and lets you place the All-Apps button (together with its divider) on the left or right.
+* **Recents:** Switch between tablet grid and classic mobile Recents with independent header scaling controls for both layouts.
+* **Bubbles:**
+  * **Bottom Bubbles:** Moves floating bubbles to the bottom of the screen for comfortable one-handed reach.
+  * **Dismiss Target:** Customize where the dismiss button appears (top, bottom, left, right, or center) with directional animations, drop shadows, and edge padding while leaving PiP windows untouched.
+  * **Backdrop & Blur:** Adjust backdrop opacity, enable `SurfaceControl` blur with configurable radius, and customize colors via a modern HSV/RGB/HEX picker with Material You dynamic theme roles and saved swatches.
+* **Bubble Launcher:** Replaces recent bubbles with a searchable app launcher styled with Google Sans typography, frosted blur, custom background and text colors, and a left/right position selector for the bubbles row.
+* **Categorized Material 3 UI:** Clean home screen with 4 base categories, dedicated detail sub-pages with system-style card Predictive Back gesture animations, Material 3 `BottomSheet` selectors, shared Undo/Redo history, a top-right `⋮` menu to restart services or reset settings (with confirmation bottom sheets), logs, and app language/icon options.
+* **GitHub Updates & What's New:** Checks GitHub Releases for updates, downloads and installs new APKs in-app, and shows a live commit timeline.
 
 ---
 
@@ -180,8 +184,12 @@ Compatible with **Android 17**.
 Since this application requests special permissions to modify internal system functions via Xposed, it is very common for **Google Play Protect** to flag it as an "Unknown app" or block it when trying to install. This is a standard false positive for root modules outside the Play Store.
 
 ✅ **This application is 100% safe and open source.**
-- It does not collect data, does not connect to the internet, and all the code is publicly available here for review.
-- You can verify the APK analysis on **[VirusTotal (0 Detections)](https://www.virustotal.com/gui/file/16e29ec671490824612686adcc6aad08b94db30f8dad8bb6c67f261c3d1cf03c?nocache=1)**.
+- It does not collect data or telemetry; it only queries the public GitHub API when checking for updates or loading the "What's new on GitHub" section, and all code is publicly available here for review.
+- You can verify the APK analysis on **[VirusTotal (0 Detections)](https://www.virustotal.com/gui/file/02358430ea675db80ab95b9555bc8308100e103026e2678706b927c4121cdc2f?nocache=1)** (or upload and scan any release yourself on VirusTotal for extra peace of mind).
+- For extra peace of mind, you can scan any release yourself:
+  1. Download the `.apk` file for the version you want from **[GitHub Releases](https://github.com/beymans-code/pixel-taskbar-enabler/releases)**.
+  2. Go to **[virustotal.com](https://www.virustotal.com/)** and click **Choose file**.
+  3. Select the downloaded `.apk` to view the full scan results across all antivirus engines.
 
 > If Play Protect blocks the installation, click on **"Learn more"** and then **"Install anyway"**.
 
@@ -191,11 +199,12 @@ Since this application requests special permissions to modify internal system fu
 
 1. Download the latest **APK** from the [Releases](https://github.com/beymans-code/pixel-taskbar-enabler/releases) page.
 2. Install the module on your device.
-3. Open your **Xposed Manager**.
+3. Open your **Xposed Manager** (LSPosed, Vector, etc.).
 4. Go to the "Modules" tab and enable **Pixel Taskbar Enabler**.
-5. Ensure that **Pixel Launcher** is checked in the target applications list.
-6. Open your root manager (such as **KernelSU**, **Magisk**, or **APatch**) and grant superuser permissions to **Pixel Taskbar Enabler**. This allows the app to restart the Pixel Launcher automatically whenever you apply changes *(otherwise, you will have to manually force stop the Pixel Launcher app via System Settings)*.
-7. Open Pixel Taskbar Enabler, adjust the options to your liking, and tap **Apply Changes**.
+5. Ensure that both **Pixel Launcher** and **System UI** are checked in the target applications list (the latter is required for the bubble features and Bubble Launcher).
+6. Open your root manager (such as **KernelSU**, **Magisk**, or **APatch**) and grant superuser permissions to **Pixel Taskbar Enabler**. This allows the app to restart Pixel Launcher and System UI automatically whenever you apply changes *(otherwise, you will have to manually force stop them via System Settings)*.
+7. Open Pixel Taskbar Enabler, turn on **Enable Module**, explore the 4 categories (**Taskbar**, **Recents**, **Bubbles**, and **Bubble Launcher**), and tap the floating **+** → **Save** button to apply changes.
+8. Use the top-right **⋮** menu whenever you want to manually restart System UI & Pixel Launcher or reset all settings to defaults.
 
 ---
 
@@ -226,6 +235,15 @@ This project is possible thanks to the following open-source contributions and t
 * [LSPosed](https://github.com/LSPosed/LSPosed): The LSPosed team for keeping the environment alive.
 * [Vector](https://github.com/JingMatrix/Vector): The Vector team for keeping the environment alive.
 * **Google & Android:** The Android operating system and the Google team.
+
+---
+
+### Release & Deploy Checklist
+
+When deploying or creating a new release:
+1. Update `AppChangelog.md`, `app/src/main/res/values/strings.xml` (`changelog_text`, `feature_*`, `instruction_*`), `app/src/main/res/values-es/strings.xml` (`changelog_text`, `feature_*`, `instruction_*`), and `README.md` (features and latest VirusTotal link) with the new version notes.
+2. Update `versionCode` and `versionName` in `app/build.gradle.kts`.
+3. Commit all release changes, create/push tag `<versionCode>-<versionName>` (e.g. `10-2.0.0`) to trigger `.github/workflows/release.yml`, and run `graphify update .`.
 
 ---
 
