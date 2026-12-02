@@ -12,7 +12,7 @@
 </p>
 
 
-| [![Download](https://img.shields.io/github/v/release/beymans-code/pixel-taskbar-enabler?style=for-the-badge&color=orange&logoColor=orange&label=Download&logo=DocuSign)](https://github.com/beymans-code/pixel-taskbar-enabler/releases/latest) | [![VirusTotal](https://img.shields.io/badge/VirusTotal-0/67_Clean-brightgreen?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/d63955e5c94c27530ea1c5729f7e3e24331527ef9da4ada415accda44ff8f41d?nocache=1) |
+| [![Download](https://img.shields.io/github/v/release/beymans-code/pixel-taskbar-enabler?style=for-the-badge&color=orange&logoColor=orange&label=Download&logo=DocuSign)](https://github.com/beymans-code/pixel-taskbar-enabler/releases/latest) | [![VirusTotal](https://img.shields.io/badge/VirusTotal-0/67_Clean-brightgreen?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/bdeb8bcfc73a00e8b96b2afc2a3dae94afe198740767f14bea9bd189d28f77c4?nocache=1) |
 |---|---|
 
 | [**GitHub Repo**](https://github.com/beymans-code/pixel-taskbar-enabler) | <a href="https://github.com/beymans-code/pixel-taskbar-enabler/releases"><img src="https://img.shields.io/github/downloads/beymans-code/pixel-taskbar-enabler/total?style=for-the-badge&logo=Bookmeter&label=Downloads&logoColor=yellow&color=yellow" width="100%"></a> | <a href="https://github.com/beymans-code/pixel-taskbar-enabler/stargazers"><img src="https://img.shields.io/github/stars/beymans-code/pixel-taskbar-enabler?style=for-the-badge&logo=github&label=Stars&color=yellow" width="100%"></a> |
@@ -75,7 +75,7 @@ Dado que esta aplicación solicita permisos especiales para modificar funciones 
 
 ✅ **Esta aplicación es 100% segura y de código abierto.**
 - No recopila datos ni telemetría; solo consulta la API pública de GitHub cuando comprueba actualizaciones o carga la sección «Novedades en GitHub», y todo el código está disponible públicamente aquí para su revisión.
-- Puedes verificar el análisis del APK en **[VirusTotal (0 Detecciones)](https://www.virustotal.com/gui/file/d63955e5c94c27530ea1c5729f7e3e24331527ef9da4ada415accda44ff8f41d?nocache=1)** (o subir y analizar cualquier versión por tu cuenta en VirusTotal para mayor seguridad).
+- Puedes verificar el análisis del APK en **[VirusTotal (0 Detecciones)](https://www.virustotal.com/gui/file/bdeb8bcfc73a00e8b96b2afc2a3dae94afe198740767f14bea9bd189d28f77c4?nocache=1)** (o subir y analizar cualquier versión por tu cuenta en VirusTotal para mayor seguridad).
 - Si prefieres mayor seguridad, puedes analizar cualquier versión tú mismo:
   1. Descarga el archivo `.apk` de la versión que quieras desde **[GitHub Releases](https://github.com/beymans-code/pixel-taskbar-enabler/releases)**.
   2. Entra en **[virustotal.com](https://www.virustotal.com/)** y pulsa **Choose file**.
@@ -185,7 +185,7 @@ Since this application requests special permissions to modify internal system fu
 
 ✅ **This application is 100% safe and open source.**
 - It does not collect data or telemetry; it only queries the public GitHub API when checking for updates or loading the "What's new on GitHub" section, and all code is publicly available here for review.
-- You can verify the APK analysis on **[VirusTotal (0 Detections)](https://www.virustotal.com/gui/file/d63955e5c94c27530ea1c5729f7e3e24331527ef9da4ada415accda44ff8f41d?nocache=1)** (or upload and scan any release yourself on VirusTotal for extra peace of mind).
+- You can verify the APK analysis on **[VirusTotal (0 Detections)](https://www.virustotal.com/gui/file/bdeb8bcfc73a00e8b96b2afc2a3dae94afe198740767f14bea9bd189d28f77c4?nocache=1)** (or upload and scan any release yourself on VirusTotal for extra peace of mind).
 - For extra peace of mind, you can scan any release yourself:
   1. Download the `.apk` file for the version you want from **[GitHub Releases](https://github.com/beymans-code/pixel-taskbar-enabler/releases)**.
   2. Go to **[virustotal.com](https://www.virustotal.com/)** and click **Choose file**.
